@@ -1,0 +1,52 @@
+{
+  "topics": [
+    {
+      "id": "DS_01",
+      "name": "Data Structures: Arrays & Linked Lists",
+      "weight": 8,
+      "frequency": "High"
+    },
+    {
+      "id": "DS_02",
+      "name": "Data Structures: Trees & Graphs",
+      "weight": 10,
+      "frequency": "High"
+    },
+    {
+      "id": "ALGO_01",
+      "name": "Algorithms: Sorting & Searching",
+      "weight": 7,
+      "frequency": "Medium"
+    },
+    {
+      "id": "ALGO_02",
+      "name": "Algorithms: Dynamic Programming",
+      "weight": 9,
+      "frequency": "High"
+    },
+    {
+      "id": "OS_01",
+      "name": "Operating Systems: Process Management",
+      "weight": 8,
+      "frequency": "High"
+    },
+    {
+      "id": "OS_02",
+      "name": "Operating Systems: Memory Management",
+      "weight": 7,
+      "frequency": "Medium"
+    },
+    {
+      "id": "DB_01",
+      "name": "Databases: SQL & Normalization",
+      "weight": 6,
+      "frequency": "Medium"
+    },
+    {
+      "id": "CN_01",
+      "name": "Computer Networks: IP & TCP",
+      "weight": 8,
+      "frequency": "High"
+    }
+  ]
+}

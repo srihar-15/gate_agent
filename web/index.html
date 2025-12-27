@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyControlAgent | Ruthless AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">CONTROL AGENT</div>
+            <div class="status" id="status-indicator">READY</div>
+        </header>
+
+        <main>
+            <!-- STAGE 1: INTAKE -->
+            <section id="stage-intake" class="active">
+                <h1>Daily Intake</h1>
+                <p>How much time do you have? Be honest.</p>
+                <div class="input-group">
+                    <input type="number" id="minutes-input" placeholder="Minutes (e.g. 60)" autofocus
+                        keydown="if(event.key==='Enter') startSession()">
+                    <button onclick="startSession()">LOCK IN</button>
+                    <button onclick="viewHistory()" class="secondary-btn">HISTORY</button>
+                </div>
+            </section>
+
+            <!-- STAGE 2: PLAN -->
+            <section id="stage-plan" class="hidden">
+                <div class="grid-layout">
+                    <div class="card topic-card">
+                        <h2>PRIMARY TARGET</h2>
+                        <div id="topic-primary" class="topic-value">Loading...</div>
+                    </div>
+                    <div class="card topic-card">
+                        <h2>REVISION</h2>
+                        <div id="topic-revision" class="topic-value">...</div>
+                    </div>
+                    <div class="card topic-card">
+                        <h2>DRILL</h2>
+                        <div id="topic-problem" class="topic-value">...</div>
+                    </div>
+                </div>
+
+                <div class="plan-content">
+                    <h3>EXECUTION PLAN</h3>
+                    <pre id="plan-text">Generating ruthless plan...</pre>
+                </div>
+
+                <button class="action-btn" onclick="startTestPhase()">TASK COMPLETE. START TEST.</button>
+            </section>
+
+            <!-- STAGE 3: EXAM -->
+            <section id="stage-test" class="hidden">
+                <h1>Active Recall Exam</h1>
+                <div id="questions-box" class="scroll-box">
+                    Typing exam papers...
+                </div>
+                <textarea id="answer-input" placeholder="Type your answers here. Don't lie to yourself."></textarea>
+                <button class="action-btn" onclick="submitTest()">SUBMIT FOR AUDIT</button>
+            </section>
+
+            <!-- STAGE 4: RESULT -->
+            <section id="stage-result" class="hidden">
+                <h1>Audit Result</h1>
+                <div id="result-status" class="huge-status">...</div>
+                <div id="result-detail" class="scroll-box">...</div>
+                <button class="action-btn" onclick="location.reload()">ACKNOWLEDGE</button>
+            </section>
+
+            <!-- VIEW: HISTORY -->
+            <section id="stage-history" class="hidden">
+                <h1>Performance Log</h1>
+                <div id="history-box" class="scroll-box">Loading...</div>
+                <button class="action-btn" onclick="location.reload()">BACK</button>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

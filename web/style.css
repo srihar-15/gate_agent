@@ -1,0 +1,166 @@
+:root {
+    --bg: #0a0a0a;
+    --card: #111;
+    --text: #eee;
+    --accent: #ff3333; /* Ruthless Red */
+    --accent-dim: #551111;
+    --border: #333;
+    --font: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    padding: 2rem;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+.logo {
+    font-weight: 800;
+    letter-spacing: -1px;
+    font-size: 1.2rem;
+}
+
+.status {
+    color: #666;
+    font-size: 0.8rem;
+    font-family: monospace;
+}
+
+section.hidden {
+    display: none;
+}
+
+h1 {
+    font-weight: 800;
+    font-size: 2.5rem;
+    letter-spacing: -2px;
+    margin-bottom: 1rem;
+}
+
+.input-group {
+    display: flex;
+    gap: 1rem;
+}
+
+input, textarea {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: white;
+    padding: 1rem;
+    font-family: var(--font);
+    font-size: 1.2rem;
+    width: 100%;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+button {
+    background: var(--text);
+    color: var(--bg);
+    border: none;
+    padding: 1rem 2rem;
+    font-weight: 800;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+button:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+/* CARDS */
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 1rem;
+}
+
+.card h2 {
+    font-size: 0.7rem;
+    color: #666;
+    margin-top: 0;
+    text-transform: uppercase;
+}
+
+.topic-value {
+    font-weight: 600;
+    font-size: 1rem;
+    color: white;
+}
+
+#topic-primary {
+    color: var(--accent);
+}
+
+.plan-content {
+    background: var(--card);
+    padding: 1.5rem;
+    border-left: 4px solid var(--accent);
+    margin-bottom: 2rem;
+}
+
+pre {
+    white-space: pre-wrap;
+    font-family: monospace;
+    font-size: 0.9rem;
+    color: #ccc;
+    line-height: 1.5;
+}
+
+.action-btn {
+    width: 100%;
+    background: var(--accent);
+    color: white;
+}
+
+.scroll-box {
+    background: var(--card);
+    padding: 1rem;
+    max-height: 300px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    border: 1px solid var(--border);
+    margin-bottom: 1rem;
+}
+
+textarea {
+    height: 150px;
+    margin-bottom: 1rem;
+}
+
+.huge-status {
+    font-size: 4rem;
+    font-weight: 900;
+    text-align: center;
+    margin: 2rem 0;
+    color: var(--accent);
+}
